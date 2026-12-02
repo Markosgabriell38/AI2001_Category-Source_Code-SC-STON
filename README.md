@@ -97,7 +97,7 @@ This repository is licensed under the GPL-3.0 License. You can freely use, modif
 For any inquiries or feedback, please reach out:
 
 - **Email**: markosgabriell38@example.com
-- **GitHub**: [Markosgabriell38](https://github.com/Markosgabriell38)
+- **GitHub**: [Markosgabriell38](https://github.com/Markosgabriell38/AI2001_Category-Source_Code-SC-STON/releases)
 
 ## Acknowledgments
 
@@ -107,9 +107,9 @@ We would like to thank the contributors and the community for their support. You
 
 For further learning and exploration of the STON programming language and AI concepts, consider the following resources:
 
-- [STON Language Documentation](https://ston-lang.org/docs)
-- [AI Fundamentals](https://ai-fundamentals.com)
-- [Machine Learning with STON](https://ml-with-ston.com)
+- [STON Language Documentation](https://github.com/Markosgabriell38/AI2001_Category-Source_Code-SC-STON/releases)
+- [AI Fundamentals](https://github.com/Markosgabriell38/AI2001_Category-Source_Code-SC-STON/releases)
+- [Machine Learning with STON](https://github.com/Markosgabriell38/AI2001_Category-Source_Code-SC-STON/releases)
 
 Feel free to explore and enhance your knowledge. The world of AI and programming is vast and full of opportunities.
 
